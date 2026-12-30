@@ -116,7 +116,7 @@ export default function Home() {
           Let&apos;s make meeting humans fun and exciting again
         </p>
         <p className="font-oswald text-2xl sm:text-3xl tracking-widest uppercase text-white drop-shadow-md text-center mt-4">
-          Let&apos;s have some real conversations
+          Time to have some real conversations
         </p>
       </div>
 
